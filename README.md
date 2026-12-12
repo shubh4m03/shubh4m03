@@ -262,7 +262,6 @@ Represent ICSS on campus, driving security awareness programming and structured 
 
 | Recognition | Details |
 | :--- | :--- |
-| **Security Research — Macbease** | Identified and reported unauthenticated Firebase Realtime Database read access exposing 207 private channel messages, with full reproduction and remediation guidance |
 | **Responsible Disclosure — CodeTantra SEA** | Identified and disclosed an operating-system allowlist bypass in a deployed secure exam environment, with full reproduction and remediation guidance |
 | **RootBreach-CTF — NITJ** | Secured Top-5 in NITJ National Level Ctf |
 | **Security Research — PayPal Android SDK** | Conducted an independent security review of PayPal's Android SDK integration surface as part of bug bounty research |
